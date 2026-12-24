@@ -32,3 +32,38 @@ The declared reference type remained Product while the runtime object type chang
 ## AI assistance
 
 ChatGPT assisted with lab guidance.
+
+## Lab 9 – Interfaces in Java
+
+### Reflection
+
+1. **What is the difference between extends and implements?**  
+   Extends allows a class to inherit fields and methods from a parent class. Implements allows a class to follow the contract defined by an interface.
+
+2. **Why is Invoice not a subclass of Product?**  
+   An invoice is not a product. However, both Book and Invoice can implement Printable because both can provide display text.
+
+3. **Why does first.calculatePrice() fail?**  
+   The reference type is Printable, which does not declare a calculatePrice() method.
+
+4. **How does DisplayService select the correct method?**  
+   Java uses dynamic method dispatch to execute the getDisplayText() implementation belonging to the actual object.
+
+5. **What happens when the interface method is removed from Invoice?**  
+   The compiler reports that Invoice does not implement the required getDisplayText() method. This demonstrates that interfaces enforce a contract.
+
+6. **Why could Customer be added without modifying DisplayService?**  
+   DisplayService depends on the Printable interface rather than individual classes. Any class implementing Printable can be added to the collection.
+
+### Console output
+
+```text
+Java Programming | Base price: 45.0 | Author: John Smith | Final price: 40.5
+Invoice: INV-1001 | Total: 75.0
+OOP Explained | Base price: 30.0 | Author: Jane Murphy | Final price: 27.0
+Customer: Alex Murphy | Email: alex@example.com
+```
+
+### AI assistance
+
+ChatGPT assisted with lab guidance.
